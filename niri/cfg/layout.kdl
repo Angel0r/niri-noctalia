@@ -4,6 +4,17 @@
 
         background-color "transparent" // <- needed for noctalia-shell to set wallpaper
 
+        focus-ring {
+            off
+        }
+
+        border {
+            on
+            width 3
+            active-color "#009966"
+            inactive-color "#174638"
+        }
+
         preset-column-widths {
             proportion 0.33333
             proportion 0.5
